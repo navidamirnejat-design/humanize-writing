@@ -1,12 +1,18 @@
-# نمونه‌های نوشتهٔ من / My writing samples
+# قلم و نمونه‌ها / My voice
 
-این پوشه برای متن‌هایی است که خودت نوشته‌ای و لحنشان را دوست داری. اسکیل قبل از نوشتن، این فایل‌ها را می‌خواند تا ریتم، طول جمله و واژگان را نزدیک‌تر کند.
+این پوشه برای هماهنگ‌شدن لحن اسکیل با نوشتهٔ خودت است.
 
-## چه چیزی اینجا بگذار
+## `STYLE-GUIDE.md`
+
+پروفایل قلم نمونه‌های ارسالی: ریتم جمله، ساختار، حرکت‌های امضا، واژگان و چیزهایی که نباید کپی شوند. اسکیل قبل از نوشتن این فایل را می‌خواند.
+
+## `samples/`
+
+متن‌های کامل خودت را اینجا بگذار. این پوشه در مخزن عمومی commit نمی‌شود تا محتوای تکراری منتشر نشود.
 
 - ۲ تا ۳ مقاله یا پست که خودت نوشته‌ای.
-- متن‌هایی با لحن و مخاطب مشابه پروژهٔ فعلی.
 - فایل‌های `.md` یا `.txt`.
+- لحن و مخاطب مشابه پروژهٔ فعلی.
 
 ## چه چیزی نگذار
 
@@ -16,8 +22,8 @@
 
 ## نکته
 
-اگر این پوشه خالی باشد، اسکیل فقط از قواعد عمومی استفاده می‌کند. با اضافه‌کردن نمونه‌ها، خروجی به لحن خودت نزدیک‌تر می‌شود.
+اگر این پوشه خالی باشد، اسکیل از قواعد عمومی و `STYLE-GUIDE.md` استفاده می‌کند. با اضافه‌کردن نمونه‌های خودت، خروجی به لحن تو نزدیک‌تر می‌شود.
 
 ---
 
-Put two or three articles you wrote and like in this folder. The skill reads them to match rhythm, sentence length, and vocabulary. Do not put AI-generated drafts, other people's work, or private data here.
+Put two or three articles you wrote and like in `samples/`. The public repo ignores the contents of that folder so your full articles are not republished. The skill reads them to match rhythm, sentence length, and vocabulary. Do not put AI-generated drafts, other people's work, or private data here.

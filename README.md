@@ -52,7 +52,7 @@ ln -s ~/.agents/skills/humanize-writing ~/.claude/skills/humanize-writing
 
 - محتوای `SKILL.md` را به‌عنوان custom instructions یا system prompt بده.
 - پوشهٔ `references/` را در پروژه یا knowledge base آپلود کن.
-- ۲ تا ۳ نمونه از نوشتهٔ خودت را در `references/my-voice/` بگذار تا لحن نزدیک‌تر شود.
+- ۲ تا ۳ نمونه از نوشتهٔ خودت را در `references/my-voice/samples/` بگذار تا لحن نزدیک‌تر شود.
 
 ## استفاده
 
@@ -78,6 +78,14 @@ ln -s ~/.agents/skills/humanize-writing ~/.claude/skills/humanize-writing
 5. **پاس انسانی‌سازی:** حذف کلیشه‌ها، جایگزینی انتزاع با رابطهٔ واقعی، اصلاح ریتم.
 6. **کنترل کیفیت:** صدا، دقت، منبع، حفظ اطلاعات در بازنویسی.
 
+## قلم اختصاصی (Voice)
+
+`references/my-voice/STYLE-GUIDE.md` پروفایل قلم نمونه‌های ارسالی است: اول‌شخص جمع، خطاب مستقیم، میانگین جمله ۲۳ تا ۲۵ کلمه با ضربه‌های کوتاه، مثال و تمثیل کاربردی، مراحل عملی، سؤال بلاغی و پایان «سخن آخر».
+
+متن کامل مقاله‌های نمونه در مخزن عمومی منتشر نشده است تا محتوای تکراری ساخته نشود. اگر نمونه‌های خودت را داری، در `references/my-voice/samples/` بگذار؛ این پوشه در git نادیده گرفته می‌شود.
+
+اسکیل اول `STYLE-GUIDE.md` را می‌خواند، بعد ۲ نمونه از `samples/` را برای ریتم. قواعد ضد-AI همیشه اولویت دارند.
+
 ## ساختار مخزن
 
 ```text
@@ -90,6 +98,9 @@ ln -s ~/.agents/skills/humanize-writing ~/.claude/skills/humanize-writing
 │   ├── custom-instructions-en.md
 │   ├── how-to-use.md
 │   └── my-voice/
+│       ├── STYLE-GUIDE.md
+│       ├── README.md
+│       └── samples/        # local only, gitignored
 ├── examples/
 │   ├── before-after-fa.md
 │   └── before-after-en.md
@@ -119,7 +130,7 @@ ln -s ~/.agents/skills/humanize-writing ~/.claude/skills/humanize-writing
 
 ## شخصی‌سازی
 
-- **لحن خودت:** ۲ تا ۳ مقالهٔ خوانا در `references/my-voice/` بگذار. اسکیل ریتم و واژگان را از آن‌ها می‌گیرد، نه محتوا را.
+- **لحن خودت:** ۲ تا ۳ مقالهٔ خوانا در `references/my-voice/samples/` بگذار. اسکیل ریتم و واژگان را از آن‌ها می‌گیرد، نه محتوا را. پروفایل قلم در `references/my-voice/STYLE-GUIDE.md` است.
 - **واژه‌های برند:** فهرست واژه‌های ممنوع یا ترجیحی برندت را در `references/brand-voice.md` بنویس و در `SKILL.md` به آن اشاره کن.
 - **مخاطب:** برای هر پروژه، مخاطب را دقیق بگو. «مدیر محصول ۳۰ ساله در تهران» خیلی بهتر از «کاربر» است.
 - **زبان:** قواعد فارسی و انگلیسی جداست. اگر دو زبانه می‌نویسی، هر بخش را با قواعد خودش کنترل کن.

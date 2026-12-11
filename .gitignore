@@ -1,3 +1,5 @@
 .DS_Store
 *.tmp
 node_modules/
+references/my-voice/samples/*
+!references/my-voice/samples/.gitkeep
